@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<tw-storydata name="הגינה שלי" startnode="1" creator="Twine" creator-version="2.10.0" format="Harlowe" format-version="3.3.9" ifid="2C009F11-B425-5537-8C80-47545DF4F4F1" options="" tags="" zoom="1" hidden>
+<style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">tw-story { direction: rtl; text-align: right; background: #eef6e9; color: #1f3320; font-family: "David Libre", David, "Times New Roman", serif; font-size: 1.6em; line-height: 1.6; }
+tw-link, .enchantment-link { color: #1d6b34; font-weight: bold; }
+tw-link:hover { color: #b3541e; }
+tw-sidebar { display: none; }</style>
+<script role="script" id="twine-user-script" type="text/twine-javascript"></script>
+<tw-passagedata pid="1" name="פתיחה" tags="" position="200,100" size="100,100">(set: $plant to &quot;&quot;)(set: $rested to false)(set: $care to &quot;&quot;)
+## הגינה שלי
+
+אחרי חורף ארוך וקשה, יוצאים שוב אל המרפסת. העציצים ריקים. על הכיסא מונח פתק:
+
+//&quot;שמרתי לך זרעים. אין שום מהירות. נחמה, מהדלת ממול.&quot;//
+
+[[לקרוא את הפתק ולצאת לגינה-&gt;נחמה]]</tw-passagedata>
+<tw-passagedata pid="2" name="נחמה" tags="" position="400,100" size="100,100">נחמה מגיעה עם קנקן תה.
+
+&quot;הגינה הזאת לא ממהרת,&quot; היא אומרת. &quot;ביקור קטן לפני הארוחה, ומה שגדל נשאר. מה נשתול ראשון?&quot;
+
+(link: &quot;ורד, בשביל הצבע&quot;)[(set: $plant to &quot;ורד&quot;)(go-to: &quot;ביקור ראשון&quot;)]
+
+(link: &quot;עץ לימון, בשביל הריח&quot;)[(set: $plant to &quot;לימון&quot;)(go-to: &quot;ביקור ראשון&quot;)]
+
+(link: &quot;נענע, בשביל התה&quot;)[(set: $plant to &quot;נענע&quot;)(go-to: &quot;ביקור ראשון&quot;)]</tw-passagedata>
+<tw-passagedata pid="3" name="ביקור ראשון" tags="" position="600,100" size="100,100">//לפני שמתחילים: פה ריק, ישיבה נוחה. אם כואב או מתעייפים, עוצרים.//
+
+שתלתם $plant. עכשיו פותחים את הפה לאט, כמו שהקלינאית הדגימה.
+
+[[ביצעתי את התנועה-&gt;נבט]]
+
+[[אני רוצה לנוח עכשיו-&gt;מנוחה]]</tw-passagedata>
+<tw-passagedata pid="4" name="מנוחה" tags="" position="800,100" size="100,100">(set: $rested to true)נחמה מוזגת תה. &quot;גם לנוח זה לטפל בגינה. הזרע יחכה.&quot;
+
+שום דבר לא נובל ושום ביקור לא נמחק.
+
+[[להמשיך כשמתאים-&gt;נבט]]</tw-passagedata>
+<tw-passagedata pid="5" name="נבט" tags="" position="1000,100" size="100,100">האדמה זזה, ונבט ירוק קטן יוצא. (if: $rested)[נחמה מחייכת: &quot;ראיתם? הוא חיכה לכם.&quot;](else:)[נחמה מוחאת כפיים בשקט.]
+
+כמה ביקורים אחר כך, ציפור קטנה עם נוצות מבריקות מתיישבת על המעקה. זאת צופית, והיא עוד חוששת.
+
+[[לשבת בשקט ולחייך-&gt;חיוך]]
+
+[[לפזר זרעים בנשיפה עם שפתיים מכווצות-&gt;זרעים]]</tw-passagedata>
+<tw-passagedata pid="6" name="חיוך" tags="" position="200,320" size="100,100">(set: $care to &quot;סבלנות&quot;)מחייכים, והשמש יוצאת מבין העננים. הצופית נשארת רגע ארוך יותר.
+
+[[ביום אחר בגינה-&gt;הרוח הגדולה]]</tw-passagedata>
+<tw-passagedata pid="7" name="זרעים" tags="" position="400,320" size="100,100">(set: $care to &quot;נדיבות&quot;)מכווצים את השפתיים, וזרעים מתפזרים בערוגה. הצופית יורדת לאכול.
+
+[[ביום אחר בגינה-&gt;הרוח הגדולה]]</tw-passagedata>
+<tw-passagedata pid="8" name="הרוח הגדולה" tags="" position="600,320" size="100,100">בלילה נושבת רוח חזקה. עלים מפוזרים בכל מקום והצופית איננה. ה$plant עומד.
+
+&quot;החורף מנסה לחזור,&quot; אומרת נחמה. &quot;מה עושים קודם?&quot;
+
+[[לנקות את העלים, תנועה אחר תנועה-&gt;ניקוי]]
+
+[[לקרוא לנחמה לעזור-&gt;עזרה]]</tw-passagedata>
+<tw-passagedata pid="9" name="ניקוי" tags="" position="800,320" size="100,100">הלסת זזה לאט מצד לצד, והרוח הרכה מפנה את העלים. הערוגה שוב נקייה.
+
+[[לחכות לצופית-&gt;ניצנים]]</tw-passagedata>
+<tw-passagedata pid="10" name="עזרה" tags="" position="1000,320" size="100,100">נחמה אוחזת במטאטא ומספרת: &quot;גם אני הפסקתי לטפל בגינה שלי, פעם. מאז שאתם כאן חזרתי אליה.&quot;
+
+אתם עושים את התנועות בקצב שלכם, והיא מטאטאת לידכם.
+
+[[לחכות לצופית-&gt;ניצנים]]</tw-passagedata>
+<tw-passagedata pid="11" name="ניצנים" tags="" position="200,540" size="100,100">על ה$plant מופיעים ניצנים. (if: $care is &quot;סבלנות&quot;)[הצופית חוזרת ומתיישבת קרוב אליכם, כי למדה שאפשר לסמוך.](else:)[הצופית חוזרת עם חומר לקן, כי מצאה כאן אוכל.]
+
+ועדת הגינה השכונתית שולחת הזמנה לחג הפריחה.
+
+[[להזמין את השכנים-&gt;יום הפריחה]]
+
+[[לחגוג בשקט עם נחמה-&gt;חג שקט]]</tw-passagedata>
+<tw-passagedata pid="12" name="יום הפריחה" tags="" position="400,540" size="100,100">הכול פורח. השכנים באים, וילדה אחת שואלת איך עושים שגינה תגדל.
+
+(if: $plant is &quot;ורד&quot;)[אתם נותנים לה ורד.](else-if: $plant is &quot;לימון&quot;)[אתם נותנים לה לימון.](else:)[אתם מכינים לכולם תה נענע.]
+
+[[אחרי החג-&gt;סוף]]</tw-passagedata>
+<tw-passagedata pid="13" name="חג שקט" tags="" position="600,540" size="100,100">אתם ונחמה יושבים מול הפריחה. (if: $plant is &quot;נענע&quot;)[יש תה מהנענע שגידלתם.](else:)[ריח ה$plant ממלא את המרפסת.] &quot;זה היה החג הכי יפה שלי,&quot; היא אומרת.
+
+[[אחרי החג-&gt;סוף]]</tw-passagedata>
+<tw-passagedata pid="14" name="סוף" tags="" position="800,540" size="100,100">(if: $care is &quot;סבלנות&quot;)[הצופית ישנה על הענף שליד הכיסא.](else:)[בקן של הצופית נשמע ציוץ חדש.]
+
+(if: $rested)[למדתם שגם מנוחה שייכת לגינה.](else:)[ביקור אחר ביקור, הגינה חזרה להיות שלכם.]
+
+נחמה מניחה שקית זרעים חדשה: &quot;לעונה הבאה.&quot;
+
+[[לשחק שוב ולבחור אחרת-&gt;פתיחה]]</tw-passagedata>
+</tw-storydata>
