@@ -5,8 +5,8 @@
       "id": "spring_bloom",
       "enabled": true,
       "startUtc": "2026-12-01T00:00:00Z",
-      "endUtc": "2026-12-08T00:00:00Z",
-      "title": "שבוע הפריחה בגינה",
+      "endUtc": "2027-03-01T00:00:00Z",
+      "title": "עונת הפריחה בגינה",
       "message": "הפרפרים הגיעו לבקר. תרגלו בקצב שלכם.",
       "dustColor": "#F27BA5",
       "backgroundColor": "#A9D8A0"
