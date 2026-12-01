@@ -1,0 +1,23 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Dd]ata/
+/[Bb]uild/
+/[Bb]uilds/
+/Havrakah_Web/
+
+# IDE generated
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# Builds
+*.apk
+*.aab
+*.zip
