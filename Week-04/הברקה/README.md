@@ -2,7 +2,7 @@
 
 משחק חידה בתלת־ממד: מסתובבים בכיכר שוק, אוספים רמזים ומפענחים פתגם נסתר.
 
-- **משחק ב-itch.io:** TODO
+- **משחק ב-itch.io:** https://gameplay-withadi.itch.io/havraka
 - **יומן שימוש ב-AI:** [AI_LOG.md](AI_LOG.md)
 
 ## הסיפור
