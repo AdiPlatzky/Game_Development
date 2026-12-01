@@ -7,7 +7,8 @@
 | מה | קישור |
 |---|---|
 | מסמך הרכיבים הדרמטיים | [dramatic-elements.md](dramatic-elements.md) |
-| העלילה ב־Twine (להורדה ולפתיחה בדפדפן) | [garden-story.html](garden-story.html) |
+| **העלילה ב־Twine, לשחק בדפדפן (GitHub Pages)** | [https://adiplatzky.github.io/Game_Development/Week-05/garden-story.html](https://adiplatzky.github.io/Game_Development/Week-05/garden-story.html) |
+| קובץ העלילה בריפוזיטורי | [garden-story.html](garden-story.html) |
 | קובץ לייבוא ב־Twine (למפת הסיפור) | [garden-twine-import.html](garden-twine-import.html) |
 | פרויקט Unity | [OralQuest](OralQuest/) |
 | המשחק הניתן לשחק (גרסת מטלה 4, ללא האירוע החי) | [itch.io](https://gameplay-withadi.itch.io/oralquest-week-4) |
