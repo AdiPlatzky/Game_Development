@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" font-family="system-ui, Arial, sans-serif" role="img" aria-label="הקשת הדרמטית של הגינה שלי">
+<rect width="920" height="460" fill="#fcfcfb"/>
+<text x="460" y="32" text-anchor="middle" font-size="20" font-weight="600" fill="#0b0b0b">הקשת הדרמטית: מתח וציפייה לאורך הביקורים בגינה</text>
+<line x1="80" x2="860" y1="380" y2="380" stroke="#e1e0d9" stroke-width="1"/>
+<text x="64" y="384" text-anchor="middle" font-size="12" fill="#52514e">0</text>
+<line x1="80" x2="860" y1="318" y2="318" stroke="#e1e0d9" stroke-width="1"/>
+<text x="64" y="322" text-anchor="middle" font-size="12" fill="#52514e">2</text>
+<line x1="80" x2="860" y1="256" y2="256" stroke="#e1e0d9" stroke-width="1"/>
+<text x="64" y="260" text-anchor="middle" font-size="12" fill="#52514e">4</text>
+<line x1="80" x2="860" y1="194" y2="194" stroke="#e1e0d9" stroke-width="1"/>
+<text x="64" y="198" text-anchor="middle" font-size="12" fill="#52514e">6</text>
+<line x1="80" x2="860" y1="132" y2="132" stroke="#e1e0d9" stroke-width="1"/>
+<text x="64" y="136" text-anchor="middle" font-size="12" fill="#52514e">8</text>
+<line x1="80" x2="860" y1="70" y2="70" stroke="#e1e0d9" stroke-width="1"/>
+<text x="64" y="74" text-anchor="middle" font-size="12" fill="#52514e">10</text>
+<text x="96" y="402" text-anchor="middle" font-size="12" fill="#52514e">1</text>
+<text x="178" y="402" text-anchor="middle" font-size="12" fill="#52514e">6</text>
+<text x="275" y="402" text-anchor="middle" font-size="12" fill="#52514e">12</text>
+<text x="421" y="402" text-anchor="middle" font-size="12" fill="#52514e">21</text>
+<text x="486" y="402" text-anchor="middle" font-size="12" fill="#52514e">25</text>
+<text x="616" y="402" text-anchor="middle" font-size="12" fill="#52514e">33</text>
+<text x="762" y="402" text-anchor="middle" font-size="12" fill="#52514e">42</text>
+<text x="811" y="402" text-anchor="middle" font-size="12" fill="#52514e">45</text>
+<text x="460" y="430" text-anchor="middle" font-size="13" fill="#52514e">מספר ביקורים שהושלמו (לא ימים בלוח השנה)</text>
+<text x="22" y="225" text-anchor="middle" font-size="13" fill="#52514e" transform="rotate(-90 22 225)">עוצמה רגשית (0 עד 10)</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" points="96.2,318.0 177.5,256.0 275.0,218.8 421.2,144.4 486.3,237.4 616.2,169.2 762.5,88.6 811.2,225.0"/>
+<circle cx="96.2" cy="318.0" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 1: פתיחה: הגינה הריקה (2.0)</title></circle>
+<text x="150" y="304" text-anchor="middle" font-size="13" fill="#0b0b0b">פתיחה: הגינה הריקה</text>
+<circle cx="177.5" cy="256.0" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 6: נבט ראשון (4.0)</title></circle>
+<text x="178" y="242" text-anchor="middle" font-size="13" fill="#0b0b0b">נבט ראשון</text>
+<circle cx="275.0" cy="218.8" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 12: הצופית מגיעה (5.2)</title></circle>
+<text x="275" y="205" text-anchor="middle" font-size="13" fill="#0b0b0b">הצופית מגיעה</text>
+<circle cx="421.2" cy="144.4" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 21: הרוח הגדולה (7.6)</title></circle>
+<text x="421" y="130" text-anchor="middle" font-size="13" fill="#0b0b0b">הרוח הגדולה</text>
+<circle cx="486.3" cy="237.4" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 25: שקט ותיקון (4.6)</title></circle>
+<text x="486" y="261" text-anchor="middle" font-size="13" fill="#0b0b0b">שקט ותיקון</text>
+<circle cx="616.2" cy="169.2" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 33: ניצנים (6.8)</title></circle>
+<text x="616" y="155" text-anchor="middle" font-size="13" fill="#0b0b0b">ניצנים</text>
+<circle cx="762.5" cy="88.6" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 42: יום הפריחה (9.4)</title></circle>
+<text x="762" y="75" text-anchor="middle" font-size="13" fill="#0b0b0b">יום הפריחה</text>
+<circle cx="811.2" cy="225.0" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>ביקור 45: אחרי החג (5.0)</title></circle>
+<text x="811" y="249" text-anchor="middle" font-size="13" fill="#0b0b0b">אחרי החג</text>
+</svg>
