@@ -8,9 +8,9 @@
 
 | מה | קישור |
 |---|---|
-| המשחק ב־itch.io (חלק א) | (יתווסף אחרי ההעלאה ל־itch.io) |
+| המשחק ב־itch.io (חלק א) | [itch.io](https://gameplay-withadi.itch.io/oralquest-6) |
 | מאגר העולם התלת־ממדי (חלק ב) | https://github.com/AdiPlatzky/OralQuest-Garden-3D |
-| העולם התלת־ממדי ב־itch.io (חלק ב) | (יתווסף אחרי ההעלאה ל־itch.io) |
+| העולם התלת־ממדי ב־itch.io (חלק ב) | [itch.io](https://gameplay-withadi.itch.io/oralquest-garden-3d) |
 | קוד המשחק (מאגר זה) | [OralQuest](OralQuest/) |
 | מסמך הרכיבים הדרמטיים (מטלה 5) | [dramatic-elements.md](../Week-05/dramatic-elements.md) |
 
