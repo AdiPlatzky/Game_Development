@@ -9,11 +9,14 @@ public class NarratorView : MonoBehaviour
     [SerializeField] private LevelLoader levelLoader;
     [SerializeField] private DustSpawner spawner;
     [SerializeField] private SeedPuzzle puzzle;
+    [SerializeField] private GardenKeeper keeper;
     [SerializeField] private HebrewLabel bubbleText;
 
     [Header("Lines (Hebrew)")]
     [SerializeField] private string guidedWelcome = "שלום, אני נחמה, השכנה. הגינה הזאת לא ממהרת.";
     [SerializeField] private string plainWelcome = "ברוכים השבים לגינה. בקצב שלכם.";
+    [SerializeField, Tooltip("{0} is the number of this visit. Added to the welcome from the second visit.")]
+    private string visitNumberLine = "זה הביקור מספר {0}.";
     [SerializeField] private string[] afterEachLeaf =
     {
         "יפה. נבט קטן יצא מהאדמה.", "עוד אחד, בלי למהר.", "הגינה מתעוררת.", "כמעט שם.", "עוד קצת.",
@@ -45,8 +48,12 @@ public class NarratorView : MonoBehaviour
         puzzle.Solved -= OnSolved;
     }
 
-    private void OnLevelStarted(LevelDefinition level) =>
-        bubbleText.Set(level.guided ? guidedWelcome : plainWelcome);
+    private void OnLevelStarted(LevelDefinition level)
+    {
+        if (level.guided) { bubbleText.Set(guidedWelcome); return; }
+        bool returning = keeper != null && keeper.VisitNumber > 1;
+        bubbleText.Set(returning ? plainWelcome + " " + string.Format(visitNumberLine, keeper.VisitNumber) : plainWelcome);
+    }
 
     private void OnLeafCleared(int index, Vector3 position)
     {

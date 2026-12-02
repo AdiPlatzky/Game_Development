@@ -34,6 +34,8 @@
 
 **חוויה (Experience).** הרעיון המרכזי של המשחק הוא שתנועת פה בריאה "מטפחת" גינה. כבר בחזרה הראשונה השחקן רואה ערימת עלים נעלמת, נבט צומח ומשמיע צליל. החוויה הזאת היא אותה חוויה בכל הביקורים.
 
+**צלילי חוץ והמשכיות.** לאורך כל המשחק (גם בתפריט) נשמעים רוח עדינה וציוץ ציפורים, כמו ביציאה לגינה. הפרחים שגדלו נשארים בערוגה גם בביקור הבא, ונחמה מציינת "זה הביקור מספר N". הנתונים נשמרים רק במכשיר, ואין בהם מידע על השחקן.
+
 **עניין (Interest).** אחרי 30 השניות יש סיבה להמשיך: ביקור נוסף עם מפה שונה, זרעים בצבעים שונים, וחידה קטנה ("אולי משהו צהוב לפינה?"). המשחק שונה ממשחקים אחרים כי השליטה היא בפנים של השחקן, והקצב קבוע על ידי השחקן ולא על ידי המשחק.
 
 ### הנדסת תוכנה: רכיבים קטנים וממוקדים
@@ -54,6 +56,10 @@
 | `DifficultyAdvisor` | כלל ההתאמה הדינמית ממסמך מטלה 5 | [DifficultyAdvisor.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/Core/DifficultyAdvisor.cs#L19) |
 | `GardenBloom` | נבטים צומחים ופרחים נפתחים | [GardenBloom.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/Presentation/GardenBloom.cs#L9) |
 | `ChimePlayer` | צלילי פעמון שנוצרים בקוד | [ChimePlayer.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/Presentation/ChimePlayer.cs#L8) |
+| `AmbientSound` | צלילי חוץ לאורך כל הזמן: רוח וציפורים | [AmbientSound.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/Presentation/AmbientSound.cs#L9) |
+| `AmbientSynth` | יוצר את הרוח והציוץ מחישוב (בלי קבצי שמע) | [AmbientSynth.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/Core/AmbientSynth.cs#L7) |
+| `GardenMemory` | מה שהגינה זוכרת בין ביקורים: מספר ביקורים והפרחים שנשארו | [GardenMemory.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/Core/GardenMemory.cs#L23) |
+| `GardenKeeper` | מציג את הפרחים מביקורים קודמים ושומר את אלה של היום | [GardenKeeper.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/Presentation/GardenKeeper.cs#L7) |
 | `NarratorView` | הדברים שנחמה אומרת, ניתנים לעריכה | [NarratorView.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/UI/NarratorView.cs#L7) |
 | `ExercisePrompt` | ההוראה היחידה שהשחקן צריך עכשיו | [ExercisePrompt.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/UI/ExercisePrompt.cs#L4) |
 | `ManualRepetitionButton` | הכפתור "עשיתי" ומקש רווח (גם בלי מצלמה) | [ManualRepetitionButton.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Scripts/UI/ManualRepetitionButton.cs#L9) |
@@ -79,8 +85,12 @@ Unity.exe -batchmode -projectPath OralQuest -runTests -testPlatform EditMode -as
 | [LevelTests.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Tests/EditMode/LevelTests.cs#L5) | ארבע רמות, מספר חזרות זהה ברמות הקושי, כל מפה חוקית (הרוח מגיעה, בתוך המסך, בלי חפיפה) |
 | [AdvisorAndTextTests.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Tests/EditMode/AdvisorAndTextTests.cs#L5) | כלל ההתאמה הדינמית, קובץ ההגדרות החיות, סידור טקסט בעברית |
 | [AdvisorAndTextTests.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Tests/EditMode/AdvisorAndTextTests.cs#L148) | הפונקציה שמזיזה נבטים בצמיחה |
+| [GardenMemoryAndSoundTests.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Tests/EditMode/GardenMemoryAndSoundTests.cs#L5) | זיכרון הגינה: סדר המקומות, החלפת הישן כשהגינה מלאה, שמירה וטעינה, קובץ פגום |
+| [GardenMemoryAndSoundTests.cs](https://github.com/AdiPlatzky/Game_Development/blob/main/Week-06/OralQuest/Assets/Tests/EditMode/GardenMemoryAndSoundTests.cs#L89) | צלילי הרוח והציוץ: אורך, טווח, קביעות לפי seed, התחלה וסיום שקטים |
 
-תוצאה אחרונה: 54 בדיקות, כולן עברו.
+תוצאה אחרונה: 70 בדיקות, כולן עברו.
+
+**מה עוד מתוכנן (לא ממומש בהגשה זו).** הליכה חופשית בגינה, גריפת עלים, השקיה וחנות שתילים עם מגוון של צמחים ועצים. הרעיון נולד אחרי שניסיתי את המשחק, והוא יהיה השלב הבא. כרגע הגינה מוצגת כערוגה אחת שמתמלאת לאורך הביקורים.
 
 ## חלק א2: שלוש רמות ומפות
 

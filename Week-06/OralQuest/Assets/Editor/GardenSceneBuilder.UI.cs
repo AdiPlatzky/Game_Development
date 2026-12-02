@@ -151,7 +151,7 @@ public static partial class GardenSceneBuilder
 
     // ---------------------------------------------------------------- game HUD
 
-    private static void BuildGameUi(LevelLoader loader, DustSpawner spawner, OralMovementDetector detector, SeedPuzzle puzzle)
+    private static void BuildGameUi(LevelLoader loader, DustSpawner spawner, OralMovementDetector detector, SeedPuzzle puzzle, GardenKeeper keeper)
     {
         Canvas canvas = MakeCanvas("GardenUI", 5);
         Transform ui = canvas.transform;
@@ -243,6 +243,7 @@ public static partial class GardenSceneBuilder
         Set(narrator, "levelLoader", loader);
         Set(narrator, "spawner", spawner);
         Set(narrator, "puzzle", puzzle);
+        Set(narrator, "keeper", keeper);
         Set(narrator, "bubbleText", bubbleText);
 
         var prompt = ui.gameObject.AddComponent<ExercisePrompt>();
@@ -342,6 +343,7 @@ public static partial class GardenSceneBuilder
         BuildCharacters(garden);
         BuildDecorations(garden);
         BuildTrees(garden);
+        AddAmbient(null);
 
         var eventSystem = new GameObject("EventSystem", typeof(EventSystem));
         var module = eventSystem.AddComponent<InputSystemUIInputModule>();

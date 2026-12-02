@@ -243,6 +243,13 @@ public static partial class GardenSceneBuilder
         Set(bloom, "puzzle", puzzle);
         Set(bloom, "plantMaterial", Materials["Plant"]);
 
+        var keeper = controllers.AddComponent<GardenKeeper>();
+        Set(keeper, "spawner", spawner);
+        Set(keeper, "puzzle", puzzle);
+        Set(keeper, "plantMaterial", Materials["Plant"]);
+        SetPositions(keeper, "slotPositions", GardenSlots());
+
+        AddAmbient(controllers.transform);
         controllers.AddComponent<AudioSource>().playOnAwake = false;
         var chime = controllers.AddComponent<ChimePlayer>();
         Set(chime, "spawner", spawner);
@@ -251,10 +258,39 @@ public static partial class GardenSceneBuilder
         var reaction = bird.gameObject.AddComponent<BirdReaction>();
         Set(reaction, "spawner", spawner);
 
-        BuildGameUi(loader, spawner, detector, puzzle);
+        BuildGameUi(loader, spawner, detector, puzzle, keeper);
 
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene);
+    }
+
+    /// <summary>Places for remembered flowers: a row along the bottom of the bed and a row along the top.</summary>
+    private static Vector2[] GardenSlots()
+    {
+        const int PerRow = 8;
+        const float Spacing = 0.8f;
+        const float StartX = -2.8f;
+        const float BottomY = -1.55f;
+        const float TopY = 1.3f;
+        const float TopShift = 0.4f;
+
+        var slots = new List<Vector2>();
+        for (int i = 0; i < PerRow; i++)
+        {
+            // Alternating rows, so the garden fills evenly from the first visits.
+            slots.Add(new Vector2(StartX + i * Spacing, BottomY));
+            slots.Add(new Vector2(StartX + TopShift + i * Spacing, TopY));
+        }
+        return slots.ToArray();
+    }
+
+    /// <summary>An object with the outdoor sounds (wind and birds).</summary>
+    internal static void AddAmbient(Transform parent)
+    {
+        var ambient = new GameObject("Ambient sound");
+        ambient.transform.SetParent(parent, false);
+        ambient.AddComponent<AudioSource>();
+        ambient.AddComponent<AmbientSound>();
     }
 
     private static void SetPositions(Object target, string field, Vector2[] positions)

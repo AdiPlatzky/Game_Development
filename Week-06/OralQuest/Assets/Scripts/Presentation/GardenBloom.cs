@@ -31,7 +31,6 @@ public class GardenBloom : MonoBehaviour
     [SerializeField, Min(0f)] private float delayBetweenFlowers = 0.25f;
     [SerializeField, Min(1f)] private float overshoot = 1.7f;
 
-    private static readonly int BaseColor = Shader.PropertyToID("_BaseColor");
     private readonly List<Transform> buds = new List<Transform>();
 
     private void OnEnable()
@@ -52,11 +51,9 @@ public class GardenBloom : MonoBehaviour
         root.SetParent(transform, false);
         root.position = position + Vector3.forward * frontOffset;
 
-        Transform stem = Part(PrimitiveType.Cylinder, root, stemColor);
-        stem.localScale = new Vector3(stemRadius * 2f, stemHeight / 2f, stemRadius * 2f);
-        stem.localPosition = Vector3.up * (stemHeight / 2f);
+        FlowerFactory.Stem(root, plantMaterial, stemColor, stemHeight, stemRadius);
 
-        Transform bud = Part(PrimitiveType.Sphere, root, stemColor);
+        Transform bud = FlowerFactory.Part(PrimitiveType.Sphere, root, plantMaterial, stemColor);
         bud.localScale = Vector3.one * budSize;
         bud.localPosition = Vector3.up * stemHeight;
         bud.name = "Bud";
@@ -76,20 +73,9 @@ public class GardenBloom : MonoBehaviour
         yield return new WaitForSeconds(delay);
         bud.gameObject.SetActive(false);
 
-        var flower = new GameObject("Flower").transform;
-        flower.SetParent(bud.parent, false);
+        Transform flower = FlowerFactory.Blossom(bud.parent, plantMaterial, petalColor, centerColor,
+            petalCount, petalSize, petalRing, centerSize);
         flower.localPosition = bud.localPosition;
-
-        for (int i = 0; i < petalCount; i++)
-        {
-            float angle = i * Mathf.PI * 2f / petalCount;
-            Transform petal = Part(PrimitiveType.Sphere, flower, petalColor);
-            petal.localScale = Vector3.one * petalSize;
-            petal.localPosition = new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0f) * petalRing;
-        }
-        Transform center = Part(PrimitiveType.Sphere, flower, centerColor);
-        center.localScale = Vector3.one * centerSize;
-        center.localPosition = Vector3.back * 0.05f;
 
         yield return Grow(flower, openSeconds);
     }
@@ -102,18 +88,5 @@ public class GardenBloom : MonoBehaviour
             yield return null;
         }
         target.localScale = Vector3.one;
-    }
-
-    private Transform Part(PrimitiveType type, Transform parent, Color color)
-    {
-        GameObject part = GameObject.CreatePrimitive(type);
-        Destroy(part.GetComponent<Collider>());
-        part.transform.SetParent(parent, false);
-        var renderer = part.GetComponent<Renderer>();
-        if (plantMaterial != null) renderer.sharedMaterial = plantMaterial;
-        var block = new MaterialPropertyBlock();
-        block.SetColor(BaseColor, color);
-        renderer.SetPropertyBlock(block);
-        return part.transform;
     }
 }
