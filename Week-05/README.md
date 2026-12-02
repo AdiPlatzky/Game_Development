@@ -11,7 +11,8 @@
 | קובץ העלילה בריפוזיטורי | [garden-story.html](garden-story.html) |
 | קובץ לייבוא ב־Twine (למפת הסיפור) | [garden-twine-import.html](garden-twine-import.html) |
 | פרויקט Unity | [OralQuest](OralQuest/) |
-| המשחק הניתן לשחק (גרסת מטלה 4, ללא האירוע החי) | [itch.io](https://gameplay-withadi.itch.io/oralquest-week-4) |
+| המשחק הניתן לשחק (גרסה עדכנית, כולל הגינה והאירוע החי) | [itch.io](https://gameplay-withadi.itch.io/oralquest-6) |
+| גרסת מטלה 4 (הישנה) | [itch.io](https://gameplay-withadi.itch.io/oralquest-week-4) |
 
 ## הפעלת האירוע החי
 
