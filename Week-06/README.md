@@ -12,6 +12,7 @@
 | מאגר העולם התלת־ממדי (חלק ב) | https://github.com/AdiPlatzky/OralQuest-Garden-3D |
 | העולם התלת־ממדי ב־itch.io (חלק ב) | [itch.io](https://gameplay-withadi.itch.io/oralquest-garden-3d) |
 | קוד המשחק (מאגר זה) | [OralQuest](OralQuest/) |
+| קוד העולם התלת־ממדי (עותק בתוך מאגר זה) | [OralQuest-Garden-3D](OralQuest-Garden-3D/) |
 | מסמך הרכיבים הדרמטיים (מטלה 5) | [dramatic-elements.md](../Week-05/dramatic-elements.md) |
 
 **איך מריצים:** פותחים את `OralQuest` ב־Unity 6000.6.7f1 ולוחצים Play. הסצנה הראשונה היא `MainMenu`. אם אין מצלמה, לוחצים על הכפתור "עשיתי" (או על מקש רווח) והמשחק ממשיך כרגיל.
