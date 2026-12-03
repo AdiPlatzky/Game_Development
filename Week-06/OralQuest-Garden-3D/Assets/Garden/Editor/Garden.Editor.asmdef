@@ -1,0 +1,22 @@
+{
+    "name": "Garden.Editor",
+    "rootNamespace": "Garden.Editor",
+    "references": [
+        "Garden.Core",
+        "Garden.Runtime",
+        "Garden.FaceInput",
+        "Unity.InferenceEngine",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
