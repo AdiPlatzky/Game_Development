@@ -1,0 +1,36 @@
+---
+# Runs GitHub Super Linter on the markdown files that a push or pull request changes.
+# Only markdown is checked (the Unity C# code is checked by the Unity tests instead).
+name: Lint
+
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          # Super Linter needs the full history to find the changed files.
+          fetch-depth: 0
+
+      - name: Run Super Linter
+        uses: super-linter/super-linter/slim@v7
+        env:
+          # Only the files that changed are checked, not the whole repository.
+          VALIDATE_ALL_CODEBASE: false
+          DEFAULT_BRANCH: main
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Setting one VALIDATE_* flag to true switches all the others off.
+          VALIDATE_MARKDOWN: true
+          # Unity packages and generated files are not ours to lint.
+          FILTER_REGEX_EXCLUDE: .*/(Packages|Library|Temp)/.*

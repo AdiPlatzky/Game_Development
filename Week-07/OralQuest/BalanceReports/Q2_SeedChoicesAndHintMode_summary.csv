@@ -1,0 +1,10 @@
+seed_choices,hint_mode,mean_mistakes_random_bot,mean_mistakes_hint_bot,mean_hints_pressed_hint_bot,completion_random_bot,completion_hint_bot
+1,Immediate,0,0,0,1,1
+1,AfterMistake,0,0,0,1,1
+1,OnRequest,0,0,1,1,1
+2,Immediate,0.5,0,0,1,1
+2,AfterMistake,0.5,0.5,0,1,1
+2,OnRequest,0.5,0,1,1,1
+4,Immediate,1.5,0,0,1,1
+4,AfterMistake,1.5,0.7,0,1,1
+4,OnRequest,1.5,0,1,1,1
