@@ -1,0 +1,13 @@
+---
+# markdownlint rules for this repository.
+# The write-ups are in Hebrew and use an HTML div for right-to-left text,
+# so the rules about line length, inline HTML and similar are switched off.
+default: true
+MD013: false   # line length
+MD033: false   # inline HTML (the dir="rtl" wrapper)
+MD041: false   # first line must be a heading (the wrapper comes first)
+MD024: false   # repeated heading names (question 1, question 2 ...)
+MD036: false   # bold text used as a label
+MD040: false   # code block language
+MD025: false   # one H1 per file (the wrapper)
+MD045: false   # image alt text
